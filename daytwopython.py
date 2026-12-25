@@ -1,8 +1,8 @@
 age = 8
-# if age >= 16:
-#     print("your are eligible")
-# else:
-#     print("your are not eligible")
+if age >= 16:
+    print("your are eligible")
+else:
+    print("your are not eligible")
     
 fruits = ["mango","apple","banana"]
 fruits.append("jj")
@@ -32,6 +32,18 @@ print(list1)
 
 minnumbers = [10,23,45,56,45]
 print(minnumbers.count(45))
+
+colors = ("red", "blue", "green", "yellow", "blue")
+print(colors.index("green"))
+print(colors.index('blue'))
+
+
+maxnumbers = (12,56,12,22,43,45)
+maxnumbers.count(12)
+# print(maxnumbers);
+
+
+
 
 
     
