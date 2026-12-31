@@ -151,12 +151,16 @@ print(marks)'''
 #print(fruits3)
 
 
-languages = ["JavaScript", "Python", "Java", "C++"]
-print("Python" in languages)
-print("Python" not in languages)
+#languages = ["JavaScript", "Python", "Java", "C++"]
+#print("Python" in languages)
+#print("Python" not in languages)
 
+#numbers = [10, 20, 30, 40, 50]
+#del numbers  [2]
+#print(numbers)
 
-
-
+numbers = [10, 20, 30, 40, 50, 60]
+del numbers[:]
+print(numbers)
 
 
